@@ -27,7 +27,7 @@ I work as a player-coach: I lead people and I still build and run the systems my
 
 ## Projects
 
-> The source code of these projects is private. This page describes what each one does and why it exists.
+> The source code of these projects is private, except LocalSandbox, which is open source (MIT). This page describes what each one does and why it exists.
 
 ### PAM: Personal Autonomous Manager
 A self-hosted stack of AI agents that automates my own work.
@@ -44,8 +44,8 @@ When an agent's context is compacted, it forgets what was already established an
 Every record carries its freshness and its source. It works through hooks: on each message and after every compaction.
 - **Shows:** an answer to one of the real weak spots of agents: lost context, repeated work and wasted tokens.
 
-### Script sandbox
-An isolated environment that checks scripts for malicious behaviour before they run.
+### LocalSandbox: script sandbox ([open source](https://github.com/PAM-FACTORY/LocalSandbox))
+Checks an admin script before it runs: a dangerous-command scan and a run in a disposable Windows Sandbox next to decoy folders, with an HTML risk report.
 - Agents write and run code; this answers the question "will this script harm us?" before it does.
 - **Shows:** a security-first approach to AI in production.
 
