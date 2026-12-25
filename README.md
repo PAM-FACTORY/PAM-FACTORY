@@ -27,7 +27,7 @@ I work as a player-coach: I lead people and I still build and run the systems my
 
 ## Projects
 
-> The source code of these projects is private, except LocalSandbox, which is open source (MIT). This page describes what each one does and why it exists.
+> The source code of these projects is private, except LocalSandbox and subagent-usage, which are open source (MIT). This page describes what each one does and why it exists.
 
 ### PAM: Personal Autonomous Manager
 A self-hosted stack of AI agents that automates my own work.
@@ -49,6 +49,11 @@ Checks an admin script before it runs: a dangerous-command scan and a run in a d
 - Agents write and run code; this answers the question "will this script harm us?" before it does.
 - **Shows:** a security-first approach to AI in production.
 
+### subagent-usage: token counter for AI subagents ([open source](https://github.com/PAM-FACTORY/subagent-usage))
+Counts how many tokens Claude Code subagents actually consumed, from the logs on your own machine. Python, no dependencies.
+- In the logs we checked, the number in a subagent's completion notice is the size of its last request, not its total. This tool adds up every request.
+- **Shows:** cost control for agent systems based on measurements, not on the first number on the screen.
+
 ### Angren business channel
 A Telegram channel about business in Angren, Uzbekistan, with automated collection and posting.
 - **Shows:** a working automation anyone can see from the outside, and knowledge of the local market.
@@ -69,4 +74,4 @@ I write about AI adoption in business, agent engineering and AI in Central Asia,
 
 ### Коротко по-русски
 
-ИТ-руководитель и инженер по ИИ, «играющий тренер». Помогаю компаниям Центральной Азии внедрять ИИ-агентов (Claude, GPT, Gemini, DeepSeek): от задачи и безопасности данных до работающей системы и измеренного результата. За плечами 20 лет в ИТ (Microsoft, Cisco), должность заместителя директора по СНГ, команды до 10 человек и опыт инвестиционных проектов. Построил собственный стек агентов PAM, память для агентов «Библиотекарь», песочницу для проверки скриптов и автоматический Telegram-канал о бизнесе Ангрена. Пишу о внедрении ИИ и консультирую компании.
+ИТ-руководитель и инженер по ИИ, «играющий тренер». Помогаю компаниям Центральной Азии внедрять ИИ-агентов (Claude, GPT, Gemini, DeepSeek): от задачи и безопасности данных до работающей системы и измеренного результата. За плечами 20 лет в ИТ (Microsoft, Cisco), должность заместителя директора по СНГ, команды до 10 человек и опыт инвестиционных проектов. Построил собственный стек агентов PAM, память для агентов «Библиотекарь», песочницу для проверки скриптов, счётчик расхода токенов субагентами и автоматический Telegram-канал о бизнесе Ангрена. Пишу о внедрении ИИ и консультирую компании.
